@@ -1,7 +1,7 @@
 # SEAQL — UAV Cybersecurity Operations Center (v9: command-center homepage + themed rooms)
 
 Premium SOC-style dashboard for the SEAQL Final Year Project
-(Bahria University, Lahore Campus · BSIT · project code BSIT-S26-013 · Supervisor: Ms. Munaza Sher).
+(Bahria University, Lahore Campus · BSIT · project code BSIT-S26-003 · Supervisor: Ms. Munaza Sher).
 
 - **`dashboard.html`** — the security platform in the original **V3 design**; opens on the **Security Command Center**
 - **AI Detection Lab** — serves your FYP model, the **Hybrid AE-Stacked Ensemble** (binary benign / attack), with Random Forest as a baseline · see `docs/HYBRID_MODEL_EVALUATION.md`
