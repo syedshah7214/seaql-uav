@@ -1,6 +1,6 @@
 # SEAQL — Scalable, Explainable, and Adaptive Quantum-Resilient Federated Learning for UAV Swarm Cybersecurity
 
-**Final Year Project · BS Information Technology · Bahria University, Lahore Campus · Spring 2023 · Project code BSIT-S26-013**
+**Final Year Project · BS Information Technology · Bahria University, Lahore Campus · Spring 2023 · Project code BSIT-S26-003**
 **Supervisor:** Ms. Munaza Sher
 
 A hybrid, federated, and explainable intrusion-detection framework for UAV swarm networks, developed and evaluated on a real packet-capture dataset. This repository contains the complete, runnable research pipeline: data auditing, baseline models, federated learning, an autoencoder anomaly detector, and the final proposed **Hybrid AE-Stacked Ensemble**, which reaches **94.3% accuracy / 93.3% macro F1-score / 98.3% AUC** on binary attack detection.
