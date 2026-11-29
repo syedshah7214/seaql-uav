@@ -305,7 +305,7 @@
     ['viva', 'Viva Mode', 'presentation'], ['about', 'Team & Docs', 'book-open'],
   ];
   S.TEAM = [
-    { name: 'Syed Measum Shah', role: 'Team member', id: '' },
+    { name: 'Syed Measum Shah', role: 'Team member', id: '03-135231-039' },
     { name: 'Arooba Mansoor', role: 'Team member', id: '03-135231-009' },
   ];
   S.SEARCH = {
