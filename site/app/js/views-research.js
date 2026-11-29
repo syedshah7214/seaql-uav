@@ -163,9 +163,9 @@
     render(el) {
       el.innerHTML = `
       <div class="grid" style="grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)" id="abTop">
-        <article class="panel"><div class="panel-h"><div><h2>Project</h2></div><span class="chip cyan">BSIT-S26-013</span></div>
+        <article class="panel"><div class="panel-h"><div><h2>Project</h2></div><span class="chip cyan">Group ID: BSIT-S26-003</span></div>
           <h3 style="margin:0 0 6px;font-size:19px;line-height:1.35">Scalable, Explainable, and Adaptive Quantum-Resilient Federated Learning for Non-IID UAV Swarm Cybersecurity</h3>
-          <dl class="kv mt"><dt>University</dt><dd>Bahria University, Lahore Campus</dd><dt>Program</dt><dd>BS Information Technology — Final Year Project</dd><dt>Supervisor</dt><dd>Ms. Munaza Sher</dd><dt>Repository</dt><dd><a href="https://github.com/syedshah7214/seaql-uav" target="_blank" rel="noopener">github.com/syedshah7214/seaql-uav ↗</a></dd></dl></article>
+          <dl class="kv mt"><dt>University</dt><dd>Bahria University, Lahore Campus</dd><dt>Program</dt><dd>BS Information Technology — Final Year Project</dd><dt>Group ID</dt><dd>BSIT-S26-003</dd><dt>Supervisor</dt><dd>Ms. Munaza Sher</dd><dt>Repository</dt><dd><a href="https://github.com/syedshah7214/seaql-uav" target="_blank" rel="noopener">github.com/syedshah7214/seaql-uav ↗</a></dd></dl></article>
         <article class="panel"><div class="panel-h"><h2>Team</h2><span class="muted" style="font-size:12px">BSIT · Bahria University, Lahore</span></div>
           <div class="team-cards">${TEAM.map((t) => `<div class="tcard"><span class="tav">${esc(t.name.split(' ').map((p) => p[0]).join('').slice(0, 2))}</span><div><b>${esc(t.name)}</b><small>${esc(t.role)}${t.id ? ' · ' + esc(t.id) : ''}</small></div></div>`).join('')}
           <div class="tcard sup"><span class="tav"><i data-lucide="graduation-cap"></i></span><div><b>Ms. Munaza Sher</b><small>Supervisor</small></div></div></div></article>
