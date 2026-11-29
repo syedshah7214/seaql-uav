@@ -573,5 +573,5 @@ with st.container(key="research"):
                     'are not part of this demo.</div>', unsafe_allow_html=True)
 
 st.markdown(f"""<div class="foot"><span>SEAQL · Scalable, Explainable &amp; Adaptive Quantum-Resilient Federated Learning for UAV Swarm Cybersecurity</span>
-<span>Syed Measum Shah · Arooba Mansoor (03-135231-009) · Supervisor: Ms. Munaza Sher · Bahria University Lahore · BSIT FYP ·
+<span>Syed Measum Shah (03-135231-039) · Arooba Mansoor (03-135231-009) · Group ID: BSIT-S26-003 · Supervisor: Ms. Munaza Sher · Bahria University Lahore · BSIT FYP ·
 <a href="{WEBSITE}" target="_blank">Open the SEAQL dashboard ↗</a></span></div>""", unsafe_allow_html=True)
