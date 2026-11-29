@@ -11,7 +11,7 @@ short_description: SEAQL FYP - Hybrid AE-Stacked Ensemble UAV intrusion detectio
 
 # SEAQL — UAV Cybersecurity Mission Control
 
-Final Year Project, Bahria University Lahore Campus (BSIT-S26-013).
+Final Year Project, Bahria University Lahore Campus (BSIT-S26-003).
 This Space runs the full dashboard and the AI Detection Lab API
 (Hybrid AE-Stacked Ensemble, binary benign/attack, + Random Forest baseline).
 
